@@ -93,8 +93,10 @@ idf.py -p COMx erase-flash flash monitor
 ```
 *(Thay `COMx` bằng cổng COM của ESP32-C3; dùng `erase-flash` ở lần đầu sau khi đổi bảng phân vùng `partitions.csv`, các lần sau chỉ cần `idf.py -p COMx flash monitor` và mở App quét mã QR hiện trên màn hình monitor để cấp Wi-Fi cho thiết bị).*
 
-### B. Build App Android (`phone_app/esp-rainmaker-android`)
-1. Mở thư mục `Project_Final/phone_app/esp-rainmaker-android` bằng **Android Studio**.
+### B. Tải nhanh hoặc Build App Android (`phone_app/esp-rainmaker-android`)
+- **Cài đặt nhanh từ file APK dựng sẵn:** Tải trực tiếp [SmartLight_v1.1.apk](https://github.com/Locvan/PBL5-Smart-Light/releases/download/v1.1/SmartLight_v1.1.apk) tại mục [Releases (v1.1)](https://github.com/Locvan/PBL5-Smart-Light/releases/tag/v1.1) về điện thoại Android để cài đặt và sử dụng ngay (đã cấu hình sẵn `Smart Light`, `security=1`, `transport=Both`, Local Control và OTA).
+- **Hoặc tự build từ mã nguồn:**
+1. Mở thư mục `phone_app/esp-rainmaker-android` bằng **Android Studio**.
 2. Kiểm tra file `local.properties`:
    - Sửa `sdk.dir` trỏ đúng tới thư mục Android SDK trên máy bạn.
    - Đổi `appName=` thành tên app nhóm bạn muốn hiển thị trên điện thoại (ví dụ `Smart Light PBL5`).
