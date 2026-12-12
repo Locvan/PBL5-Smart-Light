@@ -1,0 +1,22 @@
+# ESP-IDF build outputs & downloaded components
+**/build/
+**/managed_components/
+*.pyc
+__pycache__/
+
+# Android Studio / Gradle outputs & local SDK path
+**/.gradle/
+**/.kotlin/
+**/.idea/
+**/local.properties
+*.iml
+*.apk
+*.aab
+
+# IDE / OS / Office temp files
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.log

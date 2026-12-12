@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#00897B</color>
+    <color name="colorPrimaryDark">#1a1a1a</color>
+    <color name="colorAccent">#26A69A</color>
+    <color name="blue">#0033CC</color>
+    <color name="orange">#FF9900</color>
+    <color name="color_esp_logo">#CA1627</color>
+
+    <color name="toolbar_items">#CBCBCB</color>
+    <color name="text_border_default">#303232</color>
+    <color name="text_border_selected">#26A69A</color>
+    <color name="alert">#AC1600</color>
+    <color name="button_default">#00897B</color>
+    <color name="color_text_on">#4CAF50</color>
+    <color name="color_text_off">#CA1627</color>
+    <color name="color_err_text">#FF3B30</color>
+
+    <!-- Light theme colors (Jade / Xanh ngoc) -->
+    <color name="color_border">#B2DFDB</color>
+    <color name="color_text">#1a1a1a</color>
+    <color name="color_background">#E0F4F1</color>
+    <color name="color_card_background">#FFFFFF</color>
+    <color name="color_input_background">#FFFFFF</color>
+    <color name="color_orange">#ff5207</color>
+    <color name="color_text_secondary">#4E7A74</color>
+    <color name="color_remove">#ffeee6</color>
+    <color name="color_dark_gray">#555555</color>
+    <color name="color_light_gray">#BBBBBB</color>
+    <color name="toolbar_color">#00897B</color>
+    <color name="splash_image_tint">#00897B</color> <!-- Primary color for light theme -->
+    <color name="transparent_color">#FFFFFF</color>
+
+    <!-- Device status colors (not used in light theme but defined for consistency) -->
+    <color name="device_online_background">#FFFFFF</color> <!-- White background for light theme -->
+    <color name="device_offline_background">#F0FAF8</color> <!-- Soft jade tint for offline -->
+
+    <!-- Dark band behind the light-mode home header: 40% at the top, 32% at the bottom of the
+         group tabs, so the white title and tab labels on the photo stay readable -->
+    <color name="home_header_scrim_top">#66000000</color>
+    <color name="home_header_scrim_tabs">#52000000</color>
+
+</resources>

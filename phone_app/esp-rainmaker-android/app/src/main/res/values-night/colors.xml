@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#26A69A</color>
+    <color name="colorPrimaryDark">#ffffffff</color>
+    <color name="colorAccent">#4DB6AC</color>
+    <color name="blue">#0033CC</color>
+    <color name="orange">#FF9900</color>
+    <color name="color_esp_logo">#CA1627</color>
+
+    <color name="toolbar_items">#CBCBCB</color>
+    <color name="text_border_default">#303232</color>
+    <color name="text_border_selected">#4DB6AC</color>
+    <color name="alert">#AC1600</color>
+    <color name="button_default">#26A69A</color>
+    <color name="color_text_on">#4CAF50</color>
+    <color name="color_text_off">#CA1627</color>
+    <color name="color_err_text">#FF3B30</color>
+
+    <!-- Dark theme colors (Deep Jade / Xanh ngoc toi) -->
+    <color name="color_border">#2B5E58</color>
+    <color name="color_text">#f2f1fc</color>
+    <color name="color_background">#0E2926</color>
+    <color name="color_card_background">#173B37</color>
+    <color name="color_input_background">#173B37</color>
+    <color name="color_orange">#ff5207</color>
+    <color name="color_text_secondary">#80CBC4</color>
+    <color name="color_remove">#ffeee6</color>
+    <color name="color_dark_gray">#555555</color>
+    <color name="color_light_gray">#BBBBBB</color>
+    <color name="toolbar_color">#0A1F1D</color>
+    <color name="splash_image_tint">#4DB6AC</color>
+    <color name="transparent_color">#173B37</color>
+    
+    <!-- Device status colors -->
+    <color name="device_online_background">#1E4D48</color>
+    <color name="device_offline_background">#173B37</color>
+</resources>

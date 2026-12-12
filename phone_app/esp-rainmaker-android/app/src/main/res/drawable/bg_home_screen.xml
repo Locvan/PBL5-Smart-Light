@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Jade green (Xanh ngoc) home screen background: rich teal top band keeps white title & tabs readable, fading into soft jade mint -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/color_background" />
+        </shape>
+    </item>
+    <item
+        android:gravity="top"
+        android:height="270dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#00695C"
+                android:centerColor="#00897B"
+                android:centerY="0.68"
+                android:endColor="@color/color_background" />
+        </shape>
+    </item>
+</layer-list>
